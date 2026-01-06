@@ -160,23 +160,6 @@ GSE123966-rnaseq-analysis/
     └── conftest.py                    # Pytest configuration
 ```
 
----
-
-## 📖 Documentation
-
-### For Users
-
-- **[Quick Start](#quick-start)** — 5-minute setup
-- **[docs/METHODS.md](docs/METHODS.md)** — Statistical methodology (t-test, FDR, PCA math)
-- **[docs/RESULTS.md](docs/RESULTS.md)** — Interpretation of outputs
-- **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)** — Common issues and solutions
-
-### For Developers
-
-- **[docs/Code_Explanation_Beginners.md](docs/Code_Explanation_Beginners.md)** — Code walkthrough (5,000+ words)
-- **[docs/PCA_Code_Explanation.md](docs/PCA_Code_Explanation.md)** — Detailed PCA implementation
-- **[docs/GSE123966_case_study_full.md](docs/GSE123966_case_study_full.md)** — Complete case study (8,000+ words)
-
 ### For Researchers
 
 - **[docs/GSE123966_case_study_full.md](docs/GSE123966_case_study_full.md)** — Publication-ready analysis report
